@@ -1,11 +1,11 @@
+> **Restored 2026-12-16 and consolidated.** The maintained copy of this repository now lives in [szl-holdings/a11oy-net → `docs/developers/`](https://github.com/szl-holdings/a11oy-net/tree/main/docs/developers) (consolidation PR: https://github.com/szl-holdings/a11oy-net/pull/380). This repository is kept, public, as the historical record; make new changes in a11oy-net.
+
 > **SZL Holdings** · Doctrine v11 · Λ = Conjecture 1 (advisory, never "green"/theorem) · canonical [a-11-oy.com](https://a-11-oy.com)
 
 # developers
 
-> ⚠️ **DEPRECATED — migrated to [`szl-holdings/docs-site`](https://github.com/szl-holdings/docs-site/tree/main/docs/developers) (published at `docs.szlholdings.com`).**
 > These pages now live under `docs/developers/` in the unified docs site. The
 > **[Holographic Estate](https://szlholdings-a11oy.hf.space/holographic)** link is preserved there.
-> This repo is **deprecated but NOT archived** — archival is a later founder step. See [`DEPRECATED.md`](./DEPRECATED.md).
 
 **SZL Holdings developer hub** · Doctrine v11 LOCKED (749 / 14 / 163) · Apache-2.0
 
@@ -70,4 +70,3 @@ honesty label. Mobile-friendly.
 *Doctrine v11 LOCKED · 749/14/163 · c7c0ba17 · Apache-2.0*
 
 Signed-off-by: Stephen P. Lutar Jr. <stephenlutar2@gmail.com>
-
