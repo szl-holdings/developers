@@ -371,8 +371,12 @@ curl -s https://szlholdings-a11oy.hf.space/api/a11oy/v1/willay/doctrine | jq .
 ## Signing details
 
 DSSE envelope format: `DSSEv1 || <PAE(payload_type, payload)>` signed with ECDSA-P256-SHA256.  
-Key fingerprint: `szlholdings-cosign-d3028f8a` (org cosign key, public at
-`https://raw.githubusercontent.com/szl-holdings/.github/main/keys/cosign.pub`).
+The historical public identifier `szlholdings-cosign-d3028f8a` refers to the
+[repository-root public key](https://github.com/szl-holdings/.github/blob/f56fb383dde35e6dd4a0cb461e81364894368089/cosign.pub).
+The file under `keys/cosign.pub` has a different identifier, `421a1422`.
+Consult the [key history](https://github.com/szl-holdings/.github/blob/f56fb383dde35e6dd4a0cb461e81364894368089/keys/README.md)
+and the expected signer for the receipt being checked. This example does not
+establish which signer a running service uses.
 
 **Honest:** When `HATUN_MCP_SIGNING_KEY` is not set in the runtime environment, WILLAY returns
 an honest `PLACEHOLDER-UNSIGNED` receipt rather than fabricating a signature. This is not

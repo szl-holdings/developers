@@ -1,0 +1,4 @@
+# This exact historical line documents a public Cosign key identifier.
+# See https://github.com/szl-holdings/.github/blob/f56fb383dde35e6dd4a0cb461e81364894368089/keys/README.md
+# Only this one finding is classified. Later commits and other lines remain scanned.
+5bd1e7e7bc54d28cf90cf64acf09073fa0173272:WILLAY_API.md:generic-api-key:369
